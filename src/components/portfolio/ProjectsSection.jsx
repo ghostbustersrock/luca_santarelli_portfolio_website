@@ -89,7 +89,7 @@ const projects = [
     linkLabel: "fantasy-carbon.alliedoffsets.com",
   },
   {
-    title: "iRecycle — MSc Final Year Project",
+    title: "iRecycle — BEng Final Year Project",
     category: "iOS Application",
     tagline: "Barcode scanning for intelligent recycling guidance.",
     problem: "Most people don't know how to recycle product packaging correctly — different materials, different councils, different rules. The information exists but isn't accessible at the point of disposal.",
