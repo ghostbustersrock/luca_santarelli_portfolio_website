@@ -4,9 +4,28 @@ import { ChevronDown } from "lucide-react";
 
 const experiences = [
   {
+    role: "Independent Projects & Travel (Career Break)",
+    company: "Self-directed",
+    period: "Sep. 2026 — Feb. 2027",
+    location: "Southeast Asia",
+    type: "Career break",
+    overview: "Took time off to travel and volunteer across Southeast Asia while continuing to build independent projects remotely, and invested the time in deepening my Product/Software Engineering and AI skills through technical books and online courses.",
+    impact: null,
+    achievements: [
+      "Building Wavo Life, a part-time project with two friends, owning product, backend and frontend",
+      'Finished reading "AI Engineering: Building Applications with Foundation Models" by Chip Huyen',
+      "Taught web and computer programming basics at a children's home in Thailand",
+      "Taught English and Italian to my host family's children in Vietnam",
+      "Organised volunteering lessons and travel plans on short notice, while communicating with non-English-speaking locals",
+    ],
+    tags: ["Python", "JavaScript", "HTML", "CSS", "Teaching", "Communication", "Planning"],
+    challenge: "Communicating with non-English-speaking locals and organising volunteering and travel steps with only a few days, or sometimes hours, of notice.",
+    lesson: "Before assuming anything or acting, put yourself in the other person's shoes and consider where they're coming from.",
+  },
+  {
     role: "Software Engineer",
     company: "AlliedOffsets",
-    period: "2024 — Present",
+    period: "2024 — 2026 (ending July)",
     location: "London, UK",
     type: "Backend, Data & AI Engineering",
     overview: "AlliedOffsets is a carbon market intelligence platform providing data-driven insights to analysts, traders and Environmental, Social, and Governance (ESG) professionals across the global voluntary carbon market.",
@@ -24,25 +43,26 @@ const experiences = [
     challenge: "Scraping highly inconsistent, poorly structured registry websites at scale — each with different layouts, authentication mechanisms, and anti-bot protections — while maintaining pipeline reliability in production.",
     lesson: "Owning a production system teaches you things no tutorial ever can. Reliability, observability and graceful failure handling are not optional extras — they're the product.",
   },
-  {
-    role: "Quality Assurance Tester (Freelance)",
-    company: "Test IO Community",
-    period: "2025 — Present",
-    location: "Remote",
-    type: "Software Testing",
-    overview: "Test IO is a crowdtesting platform connecting freelance testers with global companies to perform real-world functional, exploratory, and usability testing on web and mobile applications.",
-    impact: "Surfaced defects across a wide range of client products before release, helping teams catch issues real users would hit, and ship higher-quality software faster.",
-    achievements: [
-      "Conducted functional, exploratory, and usability testing on web and mobile applications for a range of global clients",
-      "Identified, documented, and submitted detailed bug reports, including reproduction steps, screenshots, and screen recordings",
-      "Tested across multiple real devices, operating systems, and browsers to surface cross-platform defects",
-      "Applied strong attention to detail to catch edge cases and usability issues within tight test cycles",
-      "Worked independently as a freelance crowd tester, managing testing priorities across concurrent client projects",
-    ],
-    tags: ["Manual Testing", "Exploratory Testing", "Usability Testing", "Bug Reporting", "Cross-browser Testing", "Cross-platform Testing"],
-    challenge: "Thoroughly testing unfamiliar products under tight cycles, working independently as a remote crowd tester without direct access to the development team.",
-    lesson: "Testing sharpened a habit that carries directly into engineering: assume nothing works until you've verified it yourself, and a clear bug report is as valuable as the bug itself.",
-  },
+  // Removing for now this experience.
+  // {
+  //   role: "Quality Assurance Tester (Freelance)",
+  //   company: "Test IO Community",
+  //   period: "2025 — 2026 (ending April",
+  //   location: "Remote",
+  //   type: "Software Testing",
+  //   overview: "Test IO is a crowdtesting platform connecting freelance testers with global companies to perform real-world functional, exploratory, and usability testing on web and mobile applications.",
+  //   impact: "Surfaced defects across a wide range of client products before release, helping teams catch issues real users would hit, and ship higher-quality software faster.",
+  //   achievements: [
+  //     "Conducted functional, exploratory, and usability testing on web and mobile applications for a range of global clients",
+  //     "Identified, documented, and submitted detailed bug reports, including reproduction steps, screenshots, and screen recordings",
+  //     "Tested across multiple real devices, operating systems, and browsers to surface cross-platform defects",
+  //     "Applied strong attention to detail to catch edge cases and usability issues within tight test cycles",
+  //     "Worked independently as a freelance crowd tester, managing testing priorities across concurrent client projects",
+  //   ],
+  //   tags: ["Manual Testing", "Exploratory Testing", "Usability Testing", "Bug Reporting", "Cross-browser Testing", "Cross-platform Testing"],
+  //   challenge: "Thoroughly testing unfamiliar products under tight cycles, working independently as a remote crowd tester without direct access to the development team.",
+  //   lesson: "Testing sharpened a habit that carries directly into engineering: assume nothing works until you've verified it yourself, and a clear bug report is as valuable as the bug itself.",
+  // },
   {
     role: "Software Engineer",
     company: "Hullabalook",
@@ -181,7 +201,12 @@ export default function ExperienceSection() {
                           </ul>
                         </div>
                         <div>
-                          <p className="text-xs font-mono text-[#8b95a1] uppercase mb-3">Technologies</p>
+                          {
+                            exp.type == "Career break" ? 
+                            <p className="text-xs font-mono text-[#8b95a1] uppercase mb-3">Skills</p>
+                            :
+                            <p className="text-xs font-mono text-[#8b95a1] uppercase mb-3">Technologies</p>
+                          }
                           <div className="flex flex-wrap gap-2">
                             {exp.tags.map((tag) => (
                               <span key={tag} className="text-xs font-mono px-2.5 py-1 rounded-md bg-blue/10 text-blue border border-blue/20">{tag}</span>

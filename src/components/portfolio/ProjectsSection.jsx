@@ -4,6 +4,25 @@ import { ArrowUpRight, X, ChevronRight } from "lucide-react";
 
 const projects = [
   {
+    title: "Wavo Life",
+    category: "Full-Stack Web App",
+    tagline: "Events discovery for Cyprus's nightlife scene, built part-time with two friends.",
+    problem: "Finding what's on in Cyprus's nightlife scene means piecing together social media posts, promoter pages and general-purpose event aggregators — none of them structured or curated for clubs, raves and going-out events.",
+    goal: "Build a structured, curated events discovery platform for Cyprus's nightlife scene that makes it quick and reliable to find what's on.",
+    solution: "A React and TypeScript web app deployed as a static site on Cloudflare Pages, with Supabase handling event and user data and authentication (sign-up and password reset, with Brevo as the SMTP provider) and Cloudflare storage serving event images and media. Behind it, Python scrapers and an AI agent built by our data/AI engineer source and structure the event data. I own product, backend and frontend, and I'm building the backend that connects everything: a self-hosted PostgreSQL database, an API layer, and a login-protected internal web app for running the agent and analysing the data.",
+    architecture: ["React + TypeScript (Frontend)", "Cloudflare Pages (Hosting)", "Supabase (Events, Users + Auth)", "Brevo (SMTP / Transactional Email)", "Cloudflare Storage (Event Media)", "Python Scrapers + AI Agent (Event Data Sourcing)", "PostgreSQL + API Layer (Self-Hosted, In Progress)", "Internal Analysis App (Login-Protected, In Progress)"],
+    tags: ["React", "TypeScript", "Supabase", "PostgreSQL", "Cloudflare", "Python", "REST APIs"],
+    challenges: "Embedding independently built scrapers and an AI agent into one coherent architecture — deciding where raw event data lives, how it's cleaned and structured before it reaches the app, and how it's exposed securely through APIs — while working remotely, part-time, in a three-person team, and scoping an MVP small enough to actually launch.",
+    results: "Currently in development: the customer-facing app is hosted and the data backend is in progress, ahead of a closed launch to early users and a public release planned for early 2027.",
+    improvements: [
+      "Finish the self-hosted PostgreSQL pipeline so scraped events flow straight into the product",
+      "Host the internal analysis app behind a proper login for the team",
+      "Gather feedback from early users and define success metrics ahead of the public release",
+    ],
+    link: "https://wavo-life.com/",
+    linkLabel: "wavo-life.com",
+  },
+  {
     title: "Maison Scanner",
     category: "Full-Stack Web App",
     tagline: "Aggregating UK property listings in one place.",
