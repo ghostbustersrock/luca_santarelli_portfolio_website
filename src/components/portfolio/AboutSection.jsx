@@ -9,7 +9,7 @@ const journey = [
   { label: "Backend & Data Engineering", sub: "QuantSpark · 2022–2023" },
   { label: "Full Stack & E-Commerce Development", sub: "Hullabalook · 2023–2024" },
   { label: "Backend, AI-Powered Applications & ETL Platforms", sub: "AlliedOffsets · 2024–2026" },
-  { label: "Travel (career break) & Independent Projects", sub: "Southeast Asia · Sep. 2026 – Feb. 2026" },
+  { label: "Travel (career break) & Independent Projects", sub: "Southeast Asia · Sep. 2026 – Feb. 2027" },
 ];
 
 const principles = [
