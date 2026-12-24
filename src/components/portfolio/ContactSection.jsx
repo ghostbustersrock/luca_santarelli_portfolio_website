@@ -76,7 +76,7 @@ export default function ContactSection() {
     { icon: Mail, label: "luca.santarelli@hotmail.it", href: "mailto:luca.santarelli@hotmail.it" },
     { icon: Linkedin, label: "Luca Santarelli", href: "https://www.linkedin.com/in/luca-s-a68182118/" },
     { icon: Github, label: "ghostbustersrock", href: "https://github.com/ghostbustersrock" },
-    { icon: MapPin, label: "EU or London, United Kingdom", href: null },
+    { icon: MapPin, label: "Rome, Italy · open to Europe, UK & remote", href: null },
   ];
 
   return (
@@ -87,7 +87,7 @@ export default function ContactSection() {
             <p className="text-xs font-mono text-blue uppercase tracking-widest mb-4">Contact</p>
             <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">Get in Touch</h2>
             <p className="text-[#8b95a1] leading-relaxed mb-8 max-w-md">
-              Open to new roles, freelance projects and technical collaborations. The fastest way to reach me is by email.
+              Open to full-time roles and technical collaborations across Europe, the UK and remote. The fastest way to reach me is by email.
             </p>
 
             <div className="space-y-3 mb-8">
@@ -118,7 +118,7 @@ export default function ContactSection() {
                 <p className="text-xs font-mono text-[#8b95a1] uppercase mb-1">Availability</p>
                 <p className="text-white font-medium text-sm flex items-center gap-2">
                   <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
-                  Open to new roles & freelance
+                  Open to full-time roles across Europe, the UK and remote
                 </p>
               </div>
               <a href="/Luca_Santarelli_CV.pdf" download className="flex items-center gap-2 text-sm text-blue hover:underline">

@@ -8,7 +8,8 @@ const journey = [
   { label: "Full Stack & E-Commerce Development", sub: "Hullabalook · 2021–2022" },
   { label: "Backend & Data Engineering", sub: "QuantSpark · 2022–2023" },
   { label: "Full Stack & E-Commerce Development", sub: "Hullabalook · 2023–2024" },
-  { label: "Backend, AI-Powered Applications & ETL Platforms", sub: "AlliedOffsets · 2024–Present" },
+  { label: "Backend, AI-Powered Applications & ETL Platforms", sub: "AlliedOffsets · 2024–2026" },
+  { label: "Travel (career break) & Independent Projects", sub: "Southeast Asia · Sep. 2026 – Feb. 2026" },
 ];
 
 const principles = [
@@ -40,16 +41,16 @@ export default function AboutSection() {
             </h2>
             <div className="space-y-4 text-[#8b95a1] leading-relaxed">
               <p>
-                I'm a software engineer with a background that spans electrical engineering, computer science, and nearly five years of professional software development. What drives me is the whole journey — from understanding a business problem to owning the system that solves it in production.
+                I'm a product-focused software engineer with a background that spans electrical engineering, computer science and 4+ years of professional software development. What drives me is the whole journey: from understanding a business problem and the people behind it, to owning the system that solves it in production.
               </p>
               <p>
-                I started as an Electrical Engineer before completing an MSc in Computer Science with distinction at Queen Mary University of London. That academic foundation gave me a deep appreciation for systems thinking, which I've applied across full-stack development, financial data pipelines, and AI-powered tooling.
+                I started in electrical engineering before completing an MSc in Computer Science with distinction at Queen Mary University of London. That foundation gave me a systems-thinking mindset, which I've applied across full-stack development, financial data pipelines and AI-powered tooling.
               </p>
               <p>
-                At AlliedOffsets, I own the data infrastructure that powers carbon market intelligence for analysts across the industry — scraping 40+ registries, running ETL pipelines, and building internal AI tools that save hours of manual work every week.
+                At AlliedOffsets (2024–2026), I was one of two engineers behind the platform powering carbon market intelligence for analysts across the industry: scraping 40+ registries daily, running ETL pipelines, and building internal tools such as RavenAI, a Claude-powered Slack assistant that saved the team hours of manual review each week, and the Fantasy Carbon League, a trading game on live market data that I built solo.
               </p>
               <p>
-                Outside of work, I build side projects that scratch real itches — like Maison Scanner, a property aggregator that started as a personal frustration with flat-hunting in London.
+                Alongside that, I build things that solve real problems. Maison Scanner started as a personal frustration with flat-hunting in London and became a self-hosted property aggregator. Today I'm building Wavo Life, a part-time project with two friends: an events discovery platform for Cyprus's nightlife scene, where I own product, backend and frontend.
               </p>
             </div>
           </motion.div>

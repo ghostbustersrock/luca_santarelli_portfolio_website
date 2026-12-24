@@ -27,18 +27,18 @@ export default function HeroSection() {
               <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
               <span className="text-sm text-[#8b95a1] font-mono">Available for new roles</span>
               <span className="text-[#8b95a1] mx-1">·</span>
-              <span className="flex items-center gap-1 text-sm text-[#8b95a1]"><MapPin size={13} /> EU or London, UK</span>
+              <span className="flex items-center gap-1 text-sm text-[#8b95a1]"><MapPin size={13} /> Rome, Italy · open to Europe, UK & remote</span>
             </motion.div>
 
             <motion.h1 {...fadeUp(0.2)} className="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-[1.1] tracking-tight mb-6">
-              Building scalable backend systems, data platforms and{" "}
+              Building reliable backend systems, data platforms and{" "}
               <span className="bg-gradient-to-r from-blue to-purple bg-clip-text text-transparent">
-                AI-powered software.
+                AI-powered products.
               </span>
             </motion.h1>
 
             <motion.p {...fadeUp(0.35)} className="text-lg text-[#8b95a1] leading-relaxed max-w-xl mb-10">
-              I'm Luca Santarelli, a Software Engineer based in the EU and London specialising in Python, cloud infrastructure, automation and modern web applications.
+              I'm Luca Santarelli, a product-focused software engineer based in Rome and open to roles across Europe, the UK and remote. I build backend systems, data platforms and full-stack apps with Python, TypeScript and React, working directly with the people who use them.
             </motion.p>
 
             <motion.div {...fadeUp(0.45)} className="flex flex-wrap gap-3 mb-10">
